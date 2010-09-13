@@ -3,12 +3,13 @@ notable distinction to existing authorization plugins is the declarative
 authorization approach.  That is, authorization rules are not programmatically
 in between business logic but collectively in an authorization configuration.
 
-Have a look at the plugin "README":README or the "declarative_authorization blog post":POST for information.  For the details, refer to the "API docs":APIDOC.
+Have a look at the plugin "README":README or the "declarative_authorization blog post":POST and "Ryan Bates' screencast":SCREENCAST for information.  For the details, refer to the "API docs":APIDOC.
 
-We also have a "Lighthouse tracker":TRACKER for your issues with the plugin and a "Google Group":GROUP for discussion of the plugin's usage.
+Refer to the "Google Group":GROUP mailing list for discussions of the plugin's usage and report issues on the "Github Issue Tracker":TRACKER.
 
 [README]http://github.com/stffn/declarative_authorization/tree/master/README.rdoc
 [POST]http://steffenbartsch.com/blog/2008/09/delclarative-authorization/
-[TRACKER]http://stffn.lighthouseapp.com/projects/20733-declarative_authorization
+[TRACKER]http://github.com/stffn/declarative_authorization/issues
 [GROUP]http://groups.google.com/group/declarative_authorization
 [APIDOC]http://www.tzi.org/~sbartsch/declarative_authorization
+[SCREENCAST]http://railscasts.com/episodes/188-declarative-authorization
