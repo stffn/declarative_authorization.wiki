@@ -1,4 +1,4 @@
-Declarative Authorization (DA) allows you to define "roles" that can automatically be applied to ActionController and ActiveRecord access to verify authorization.  I'll describe ActionController but they function quite similarly.
+Declarative Authorization (decl_auth) allows you to define "roles" that can automatically be applied to ActionController and ActiveRecord access to verify authorization.  I'll describe ActionController but they function quite similarly.
 
 h1. config/authorization_rules.rb
 
@@ -37,7 +37,7 @@ For example, a "user_manager" should be able to access the :index, :show, :edit,
 
 h1. Where do the roles come from?
 
-You must define "role_symbols" in your User model, as described elsewhere.  DA uses this method from the current_user.  current_user is a bit of the magic described further on.
+You must define "role_symbols" in your User model, as described elsewhere.  decl_auth uses this method from the current_user.  current_user is a bit of the magic described further on.
 
 h1.  Configure the ActionController to check permissions
 
@@ -57,15 +57,15 @@ To make this go, of course, you need to add a before_filter to the ActionControl
 </pre>
 
 A closer look:
-* before_filter :require_logged_in is *NOT* part of DA, but in my configuration it loads current_user which is used by DA to find the roles a user possesses.
+* before_filter :require_logged_in is *NOT* part of decl_auth, but in my configuration it loads current_user which is used by decl_auth to find the roles a user possesses.
 * filter_access_to :show, :edit, etc - this loads @user from params[:id] and uses it to check the attributes in the authorization rules
 * filter_access_to :index - index does not load @user (first of all, params[:id] would not be set!); this works because it is an absolute permission -- if you have user_manager, you have access.
 
 h1.  Magic under the hood
 
-* DA guesses that User is the right class based on the name of the ActionController class (true??).  If you were checking attributes on ProductsController, it
+* decl_auth guesses that User is the right class based on the name of the ActionController class (true??).  If you were checking attributes on ProductsController, it
   would look for the Product model to load from params[:id].
-* DA uses the current_user method in the ActionController to check the current user.  I have this defined in application.rb:
+* decl_auth uses the current_user method in the ActionController to check the current user.  I have this defined in application.rb:
 
 <pre>
 <code>
