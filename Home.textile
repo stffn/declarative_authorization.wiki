@@ -1,1 +1,8 @@
-Welcome to the declarative_authorization wiki!
+The declarative_authorization plugin offers an authorization mechanism inspired by _RBAC_.  The most 
+notable distinction to existing authorization plugins is the declarative
+authorization approach.  That is, authorization rules are not programmatically
+in between business logic but collectively in an authorization configuration.
+
+Have a look at the plugin "README":README for detailed information.
+
+[README]http://github.com/stffn/declarative_authorization/tree/master/README
