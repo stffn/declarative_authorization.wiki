@@ -5,5 +5,5 @@ in between business logic but collectively in an authorization configuration.
 
 Have a look at the plugin "README":README or a "declarative_authorization blog post":POST for detailed information.
 
-[README]http://github.com/stffn/declarative_authorization/tree/master/README
+[README]http://github.com/stffn/declarative_authorization/tree/master/README.rdoc
 [POST]http://steffenbartsch.com/blog/2008/09/delclarative-authorization/
