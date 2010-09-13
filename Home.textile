@@ -5,5 +5,9 @@ in between business logic but collectively in an authorization configuration.
 
 Have a look at the plugin "README":README or a "declarative_authorization blog post":POST for detailed information.
 
+We also have a "Lighthouse tracker":TRACKER for your issues with the plugin and a "Google Group":GROUP for discussion of the plugin's usage.
+
 [README]http://github.com/stffn/declarative_authorization/tree/master/README.rdoc
 [POST]http://steffenbartsch.com/blog/2008/09/delclarative-authorization/
+[TRACKER]http://stffn.lighthouseapp.com/projects/20733-declarative_authorization
+[GROUP]http://groups.google.com/group/declarative_authorization
