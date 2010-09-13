@@ -18,7 +18,7 @@ For example, a "user_manager" should be able to access the :index, :show, :edit,
 </code>
 </pre>
 
-* *Relative* authorization describes permission on a method and allows you to reference an object of the related type to determine permission -- for example, any user should be able to access :show, :edit, and :update on their own account, and :new and :create on any account (since the anonymous user has permission to create a new account -- this might be different on your system, of course):
+* *Relative* authorization describes permission on a method and allows you to reference an object of the related type to determine permission.  For example, any user should be able to access :show, :edit, and :update on their own account, and :new and :create on any account (since the anonymous user has permission to create a new account - this might be different on your system, of course):
 
 <pre>
 <code>
@@ -57,10 +57,9 @@ To make this go, of course, you need to add a before_filter to the ActionControl
 </pre>
 
 A closer look:
-- before_filter :require_logged_in is *NOT* part of DA, but in my configuration it
- loads current_user which is used by DA to find the roles a user possesses.
-- filter_access_to :show, :edit, etc - this loads @user from params[:id] and uses it to check the attributes in the authorization rules
-- filter_access_to :index - index does not load @user (first of all, params[:id] would not be set!); this works because it is an absolute permission -- if you have user_manager, you have access.
+* before_filter :require_logged_in is *NOT* part of DA, but in my configuration it loads current_user which is used by DA to find the roles a user possesses.
+* filter_access_to :show, :edit, etc - this loads @user from params[:id] and uses it to check the attributes in the authorization rules
+* filter_access_to :index - index does not load @user (first of all, params[:id] would not be set!); this works because it is an absolute permission -- if you have user_manager, you have access.
 
 h1.  Magic under the hood
 
