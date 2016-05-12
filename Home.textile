@@ -1,9 +1,8 @@
-The declarative_authorization plugin offers an authorization mechanism inspired by _RBAC_.  The most 
-notable distinction to existing authorization plugins is the declarative
-authorization approach.  That is, authorization rules are not programmatically
-in between business logic but collectively in an authorization configuration.
+The declarative_authorization plugin offers an authorization mechanism inspired by _RBAC_.  The most notable distinction to existing authorization plugins is the declarativeauthorization approach.  That is, authorization rules are not programmatically in between business logic but collectively in an authorization configuration.
 
 Have a look at the plugin "README":README or the "declarative_authorization blog post":POST and "Ryan Bates' screencast":SCREENCAST for information.  For the details, refer to the "API docs":APIDOC.
+
+For up-to-date installation instructions, read the [[Installation]] wiki page.
 
 Refer to the "Google Group":GROUP mailing list for discussions of the plugin's usage and report issues on the "Github Issue Tracker":TRACKER.
 
