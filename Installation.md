@@ -5,7 +5,7 @@ However, what follows is an attempt to state the steps taken to achieve the same
 1. Create the Role model.
 
   ```bash
-  rails g model Role name:string description:text
+  rails g model Role title:string description:text
   ```
 
 2. Follow the section below based on whether you want users to have a "has and belongs to many" relationship with users, or have users own roles.
