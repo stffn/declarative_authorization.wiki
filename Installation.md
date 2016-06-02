@@ -155,5 +155,19 @@ However, what follows is an attempt to state the steps taken to achieve the same
     privilege :delete, :includes => :destroy
   end
   ```
+8. To use "model security", which includes things like the handy `with_permissions_to` method, you will need to add the following line to each model with which you want "model security."
 
-8. Celebrate! It's over!
+```ruby
+using_access_control
+```
+
+e.g.
+
+```ruby
+class Employee < ActiveRecord::Base
+  using_access_control
+  ...
+end
+```
+
+9. Celebrate! It's over!
