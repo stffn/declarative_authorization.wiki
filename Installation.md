@@ -161,7 +161,7 @@ However, what follows is an attempt to state the steps taken to achieve the same
   using_access_control
   ```
 
-e.g.
+  e.g.
 
   ```ruby
   class Employee < ActiveRecord::Base
